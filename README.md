@@ -2,7 +2,7 @@
 
 A static student organizer built for `GitHub Pages + Firebase`.
 
-live here : https://preetham078.github.io/workbook/
+live here : https://preethamshaiva.github.io/workbook/
 
 It includes:
 
